@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="48%" r="54%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#10b981" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#09090b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="emeraldStroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="55%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <linearGradient id="shellFill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#14171d"/>
+      <stop offset="100%" stop-color="#0c0e12"/>
+    </linearGradient>
+    <pattern id="microDots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1.4" fill="#272a33" opacity="0.85"/>
+    </pattern>
+  </defs>
+
+  <!-- Obsidian canvas + architectural micro-dot grid -->
+  <rect width="512" height="512" fill="#09090b"/>
+  <rect width="512" height="512" fill="url(#microDots)"/>
+  <rect width="512" height="512" fill="url(#bgGlow)"/>
+
+  <!-- Subtle outer frame -->
+  <rect x="16" y="16" width="480" height="480" rx="40" fill="none" stroke="#1e222b" stroke-width="2"/>
+
+  <!-- VCR Cassette Shell -->
+  <g transform="translate(80, 138)">
+    <!-- Outer body -->
+    <rect x="0" y="0" width="352" height="236" rx="34" fill="url(#shellFill)" stroke="url(#emeraldStroke)" stroke-width="14"/>
+
+    <!-- Top inner cassette window -->
+    <rect x="34" y="34" width="284" height="114" rx="22" fill="#090b0f" stroke="#262b36" stroke-width="3"/>
+
+    <!-- Magnetic tape bridge between reels -->
+    <line x1="138" y1="91" x2="214" y2="91" stroke="#525866" stroke-width="10" stroke-linecap="round"/>
+    <line x1="142" y1="76" x2="210" y2="76" stroke="#272c37" stroke-width="3" stroke-linecap="round"/>
+    <line x1="142" y1="106" x2="210" y2="106" stroke="#272c37" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- Left Reel (Source / Recorded) -->
+    <circle cx="106" cy="91" r="36" fill="#11141a" stroke="#f4f4f5" stroke-width="10"/>
+    <circle cx="106" cy="91" r="11" fill="#f4f4f5"/>
+
+    <!-- Right Reel (Deterministic Verified Replay) -->
+    <circle cx="246" cy="91" r="36" fill="#0c1a15" stroke="#10b981" stroke-width="10"/>
+    <!-- Play / Replay triangle core -->
+    <polygon points="239,77 261,91 239,105" fill="#34d399"/>
+
+    <!-- Classic VCR lower trapezoid tape bay -->
+    <path d="M 86 236 L 106 184 L 246 184 L 266 236" fill="#0b0d11" stroke="#2a313e" stroke-width="4" stroke-linejoin="round"/>
+    <!-- Bay alignment pins -->
+    <circle cx="138" cy="210" r="6" fill="#3f4654"/>
+    <circle cx="214" cy="210" r="6" fill="#3f4654"/>
+    <rect x="164" y="206" width="24" height="8" rx="4" fill="#10b981"/>
+  </g>
+</svg>
